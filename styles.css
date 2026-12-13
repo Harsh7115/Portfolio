@@ -8,24 +8,17 @@
 }
 
 :root {
-  --bg:              #060c16;
-  --bg-card:         rgba(9, 17, 32, 0.78);
-  --bg-card-hover:   rgba(11, 22, 42, 0.92);
-  --accent:          #5eead4;
-  --accent-dim:      rgba(94, 234, 212, 0.18);
-  --accent-glow:     rgba(94, 234, 212, 0.12);
-  --purple:          #a78bfa;
-  --indigo:          #818cf8;
-  --orange:          #fb923c;
-  --green:           #22c55e;
-  --text:            #e2e8f0;
-  --muted:           #94a3b8;
-  --border:          rgba(94, 234, 212, 0.07);
-  --border-hover:    rgba(94, 234, 212, 0.28);
-  --gradient-name:   linear-gradient(135deg, #5eead4 0%, #818cf8 48%, #a78bfa 100%);
-  --gradient-border: linear-gradient(135deg, #5eead4, #818cf8, #a78bfa);
-  --shadow-card:     0 4px 40px rgba(0, 0, 0, 0.5);
-  --shadow-glow:     0 0 30px rgba(94, 234, 212, 0.1);
+  --bg:              #0b0c0e;
+  --bg-card:         #121316;
+  --bg-card-hover:   #16181c;
+  --accent:          #a7b1a0;
+  --accent-strong:   #cdd4c8;
+  --green:           #7fae8a;
+  --text:            #e9e9e7;
+  --muted:           #9a9a96;
+  --border:          rgba(255, 255, 255, 0.07);
+  --border-hover:    rgba(255, 255, 255, 0.16);
+  --shadow-card:     0 12px 40px rgba(0, 0, 0, 0.4);
 }
 
 html {
@@ -45,8 +38,9 @@ body, html {
 body {
   background-color: var(--bg);
   background-image:
-    radial-gradient(circle, rgba(94, 234, 212, 0.055) 1px, transparent 1px);
-  background-size: 30px 30px;
+    radial-gradient(900px circle at 72% -12%, rgba(255, 255, 255, 0.028), transparent 60%),
+    radial-gradient(circle, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: auto, 34px 34px;
 }
 
 /* ==============================
@@ -54,6 +48,7 @@ body {
 ============================== */
 .cursor-dot,
 .cursor-ring {
+  display: none;
   position: fixed;
   top: 0;
   left: 0;
@@ -68,21 +63,21 @@ body {
   width: 4px;
   height: 4px;
   background: var(--accent);
-  box-shadow: 0 0 6px rgba(94, 234, 212, 0.7);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
   transition: transform 0.12s ease, opacity 0.15s ease;
 }
 
 .cursor-ring {
   width: 36px;
   height: 36px;
-  border: 1px solid rgba(94, 234, 212, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   transition: width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
 }
 
 .cursor-ring.expand {
   width: 48px;
   height: 48px;
-  border-color: rgba(94, 234, 212, 0.55);
+  border-color: rgba(255, 255, 255, 0.55);
 }
 
 /* Hide on touch devices */
@@ -90,10 +85,7 @@ body {
   .cursor-dot, .cursor-ring { display: none; }
 }
 
-/* Remove default cursor on desktop */
-@media (hover: hover) {
-  * { cursor: none !important; }
-}
+/* Standard system cursor (custom cursor removed) */
 
 /* ==============================
    SCROLL PROGRESS
@@ -102,12 +94,12 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent), var(--purple));
+  height: 1px;
+  background: var(--accent);
   width: 0%;
   z-index: 9999;
   transition: width 0.08s linear;
-  box-shadow: 0 0 8px var(--accent);
+  opacity: 0.45;
 }
 
 /* ==============================
@@ -128,7 +120,7 @@ body {
   background: rgba(6, 12, 22, 0.75);
   backdrop-filter: blur(28px);
   -webkit-backdrop-filter: blur(28px);
-  border: 1px solid rgba(94, 234, 212, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 2.5rem;
   box-shadow:
     0 8px 32px rgba(0, 0, 0, 0.45),
@@ -149,24 +141,20 @@ body {
 
 .nav-link:hover {
   color: var(--text);
-  background: rgba(94, 234, 212, 0.07);
+  background: rgba(255, 255, 255, 0.07);
 }
 
 .nav-link.active {
   color: var(--accent);
-  background: rgba(94, 234, 212, 0.11);
-  box-shadow: inset 0 0 0 1px rgba(94, 234, 212, 0.2);
+  background: rgba(255, 255, 255, 0.11);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
 
 /* ==============================
    BACKGROUND GRADIENT ORBS
 ============================== */
 .bg-gradient {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
+  display: none;
 }
 
 .gradient-orb {
@@ -179,7 +167,7 @@ body {
 .orb-1 {
   width: 650px;
   height: 650px;
-  background: radial-gradient(circle, rgba(94, 234, 212, 0.11), transparent 68%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.11), transparent 68%);
   top: -200px;
   left: -160px;
   animation: orbFloat1 26s ease-in-out infinite;
@@ -188,7 +176,7 @@ body {
 .orb-2 {
   width: 550px;
   height: 550px;
-  background: radial-gradient(circle, rgba(129, 140, 248, 0.09), transparent 68%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.09), transparent 68%);
   bottom: -180px;
   left: 22%;
   animation: orbFloat2 32s ease-in-out infinite;
@@ -197,7 +185,7 @@ body {
 .orb-3 {
   width: 420px;
   height: 420px;
-  background: radial-gradient(circle, rgba(167, 139, 250, 0.09), transparent 68%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.09), transparent 68%);
   top: 30%;
   right: -60px;
   animation: orbFloat3 22s ease-in-out infinite;
@@ -247,7 +235,7 @@ body {
   inset: 0;
   background: radial-gradient(
     380px circle at var(--spot-x) var(--spot-y),
-    rgba(94, 234, 212, 0.06),
+    rgba(255, 255, 255, 0.06),
     transparent 70%
   );
   pointer-events: none;
@@ -257,7 +245,7 @@ body {
 }
 
 .sidebar:hover::before {
-  opacity: 1;
+  opacity: 0;
 }
 
 .sidebar-inner {
@@ -289,24 +277,16 @@ body {
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 8px var(--green);
-  animation: statusPulse 2.2s ease-in-out infinite;
   flex-shrink: 0;
   position: relative;
 }
 
-/* Ripple ring around status dot */
 .status-dot::after {
-  content: '';
-  position: absolute;
-  inset: -4px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(34, 197, 94, 0.5);
-  animation: statusRipple 2.2s ease-out infinite;
+  display: none;
 }
 
 @keyframes statusRipple {
@@ -338,11 +318,12 @@ body {
 
 /* Outer slow-pulse ring */
 .glow-ring-outer {
+  display: none;
   position: absolute;
   width: 174px;
   height: 174px;
   border-radius: 50%;
-  border: 1.5px solid rgba(94, 234, 212, 0.28);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
   z-index: 0;
   animation: outerPulse 3s ease-in-out infinite;
 }
@@ -350,18 +331,19 @@ body {
 @keyframes outerPulse {
   0%, 100% {
     transform: scale(1);
-    border-color: rgba(94, 234, 212, 0.2);
+    border-color: rgba(255, 255, 255, 0.2);
     box-shadow: none;
   }
   50% {
     transform: scale(1.055);
-    border-color: rgba(94, 234, 212, 0.5);
-    box-shadow: 0 0 28px rgba(94, 234, 212, 0.12);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 0 28px rgba(255, 255, 255, 0.12);
   }
 }
 
 /* Inner spinning conic ring */
 .glow-ring {
+  display: none;
   position: absolute;
   width: 156px;
   height: 156px;
@@ -387,11 +369,11 @@ body {
   height: 143px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   position: relative;
   z-index: 1;
   transition: transform 0.4s ease;
-  box-shadow: 0 0 30px rgba(94, 234, 212, 0.15);
+  box-shadow: none;
 }
 
 .profile-pic img:hover {
@@ -417,39 +399,21 @@ body {
 /* Shimmer gradient animation on name */
 .gradient-name {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 2.8rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
+  font-size: 2.55rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
   line-height: 1.05;
-  background: linear-gradient(
-    270deg,
-    #5eead4,
-    #818cf8,
-    #a78bfa,
-    #818cf8,
-    #5eead4
-  );
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--text);
   margin-bottom: 0.25rem;
-  animation: nameShimmer 6s ease-in-out infinite;
-}
-
-@keyframes nameShimmer {
-  0%   { background-position: 0% 50%;   }
-  50%  { background-position: 100% 50%; }
-  100% { background-position: 0% 50%;   }
 }
 
 .subtitle-typewriter {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 400;
-  color: var(--accent);
-  letter-spacing: 0.01em;
-  min-height: 1.2rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  min-height: 1.1rem;
 }
 
 .cursor {
@@ -472,8 +436,8 @@ body {
 }
 
 .stat-item {
-  background: rgba(94, 234, 212, 0.04);
-  border: 1px solid rgba(94, 234, 212, 0.09);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 0.65rem;
   padding: 0.6rem 0.3rem;
   text-align: center;
@@ -481,20 +445,17 @@ body {
 }
 
 .stat-item:hover {
-  background: rgba(94, 234, 212, 0.08);
-  border-color: rgba(94, 234, 212, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.22);
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(94, 234, 212, 0.07);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.07);
 }
 
 .stat-number {
   font-family: 'Space Grotesk', sans-serif;
   font-size: 1.12rem;
-  font-weight: 700;
-  background: var(--gradient-name);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  font-weight: 600;
+  color: var(--text);
   line-height: 1.2;
 }
 
@@ -567,19 +528,19 @@ body {
 
 .tpill:hover {
   color: var(--text);
-  background: rgba(94, 234, 212, 0.07);
-  border-color: rgba(94, 234, 212, 0.2);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.2);
 }
 
 .tpill.hi {
   color: var(--accent);
-  background: rgba(94, 234, 212, 0.07);
-  border-color: rgba(94, 234, 212, 0.16);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
 .tpill.hi:hover {
-  background: rgba(94, 234, 212, 0.14);
-  border-color: rgba(94, 234, 212, 0.35);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
 /* --- Education Section --- */
@@ -588,8 +549,8 @@ body {
 }
 
 .edu-card {
-  background: rgba(94, 234, 212, 0.03);
-  border: 1px solid rgba(94, 234, 212, 0.09);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 0.7rem;
   padding: 0.8rem 0.9rem;
 }
@@ -640,9 +601,9 @@ body {
 .honor-tag {
   font-size: 0.6rem;
   font-weight: 500;
-  color: var(--purple);
-  background: rgba(167, 139, 250, 0.07);
-  border: 1px solid rgba(167, 139, 250, 0.15);
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 0.9rem;
   padding: 0.12rem 0.45rem;
   letter-spacing: 0.01em;
@@ -717,10 +678,10 @@ body {
 
 .social-btn:hover {
   color: var(--accent);
-  background: rgba(94, 234, 212, 0.07);
-  border-color: rgba(94, 234, 212, 0.22);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.22);
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(94, 234, 212, 0.08);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.08);
 }
 
 /* ==============================
@@ -743,15 +704,15 @@ body {
 .content::-webkit-scrollbar { width: 4px; }
 .content::-webkit-scrollbar-track { background: transparent; }
 .content::-webkit-scrollbar-thumb {
-  background: rgba(94, 234, 212, 0.22);
+  background: rgba(255, 255, 255, 0.22);
   border-radius: 4px;
 }
 .content::-webkit-scrollbar-thumb:hover {
-  background: rgba(94, 234, 212, 0.45);
+  background: rgba(255, 255, 255, 0.45);
 }
 .content {
   scrollbar-width: thin;
-  scrollbar-color: rgba(94, 234, 212, 0.22) transparent;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
 }
 
 /* ==============================
@@ -778,11 +739,10 @@ body {
   left: 0;
   top: 50%;
   transform: translateY(-50%);
-  width: 5px;
-  height: 5px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 8px var(--accent);
 }
 
 /* ==============================
@@ -795,8 +755,6 @@ body {
   padding: 1.15rem 1.25rem;
   border-radius: 1rem;
   border: 1px solid var(--border);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
   position: relative;
 
   /* Scroll reveal start state */
@@ -810,38 +768,10 @@ body {
     box-shadow 0.28s ease;
 }
 
-/* Gradient border via ::before */
-.block::before {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  background: var(--gradient-border);
-  z-index: -1;
-  opacity: 0;
-  transition: opacity 0.35s ease;
-}
-
-.block::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: calc(1rem - 1px);
-  background: var(--bg-card);
-  z-index: -1;
-  transition: background 0.28s ease;
-}
-
-.block:hover::before {
-  opacity: 1;
-}
-
-.block:hover::after {
-  background: var(--bg-card-hover);
-}
-
 .block:hover {
-  box-shadow: var(--shadow-card), var(--shadow-glow);
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-card);
 }
 
 .block.visible {
@@ -861,7 +791,7 @@ body {
   color: var(--accent);
   margin-bottom: 0.65rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(94, 234, 212, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .intro-text {
@@ -924,9 +854,9 @@ body {
   font-size: 0.58rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  background: rgba(94, 234, 212, 0.1);
+  background: rgba(255, 255, 255, 0.1);
   color: var(--accent);
-  border: 1px solid rgba(94, 234, 212, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 4px;
   padding: 0.1rem 0.38rem;
   text-transform: uppercase;
@@ -990,26 +920,26 @@ body {
   font-weight: 600;
   font-family: 'Inter', sans-serif;
   letter-spacing: 0.02em;
-  background: rgba(94, 234, 212, 0.07);
+  background: rgba(255, 255, 255, 0.07);
   color: var(--accent);
-  border: 1px solid rgba(94, 234, 212, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   transition: all 0.2s ease;
 }
 
 .badge:hover {
-  background: rgba(94, 234, 212, 0.14);
-  border-color: rgba(94, 234, 212, 0.38);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.38);
 }
 
 .badge.orange {
-  background: rgba(251, 146, 60, 0.07);
-  color: var(--orange);
-  border-color: rgba(251, 146, 60, 0.18);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--accent);
+  border-color: rgba(255, 255, 255, 0.12);
 }
 
 .badge.orange:hover {
-  background: rgba(251, 146, 60, 0.14);
-  border-color: rgba(251, 146, 60, 0.38);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.38);
 }
 
 /* ==============================
@@ -1048,11 +978,8 @@ body {
    CURRENTLY FOCUSED ON
 ============================== */
 .focused-block {
-  background: linear-gradient(
-    135deg,
-    rgba(129, 140, 248, 0.04),
-    rgba(94, 234, 212, 0.04)
-  );
+  background: var(--bg-card);
+  border-left: 2px solid rgba(255, 255, 255, 0.18);
 }
 
 .focused-list {
@@ -1085,11 +1012,7 @@ body {
    BEYOND TECH
 ============================== */
 .beyond-block {
-  background: linear-gradient(
-    135deg,
-    rgba(94, 234, 212, 0.035),
-    rgba(167, 139, 250, 0.035)
-  );
+  background: var(--bg-card);
 }
 
 /* ==============================
@@ -1104,23 +1027,22 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.48rem;
-  padding: 0.72rem 2.2rem;
-  font-size: 0.875rem;
+  padding: 0.68rem 2rem;
+  font-size: 0.86rem;
   font-weight: 600;
   font-family: 'Inter', sans-serif;
-  color: var(--bg);
+  color: var(--text);
   text-decoration: none;
-  border-radius: 0.65rem;
-  background: linear-gradient(135deg, var(--accent), var(--indigo));
-  border: none;
-  transition: all 0.3s ease;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--border-hover);
+  transition: all 0.25s ease;
   letter-spacing: 0.02em;
-  box-shadow: 0 4px 22px rgba(94, 234, 212, 0.28);
 }
 
 .resume-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 36px rgba(94, 234, 212, 0.38);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.3);
 }
 
 /* ==============================
@@ -1132,7 +1054,7 @@ body {
   align-items: center;
   margin: 0.5rem 1.1rem 1.8rem;
   padding: 1rem 0;
-  border-top: 1px solid rgba(94, 234, 212, 0.08);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   font-size: 0.76rem;
 }
 

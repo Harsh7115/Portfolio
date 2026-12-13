@@ -103,7 +103,9 @@ sectionIds.forEach((id) => {
 (function typewriter() {
   const el = document.getElementById('typewriter-text');
   if (!el) return;
+  return; // static subtitle; typewriter effect disabled for a cleaner look
 
+  // eslint-disable-next-line no-unreachable
   const phrases = [
     'AI & Backend Engineer',
     'CS Grad · U of Arizona',
@@ -190,6 +192,7 @@ document.querySelector('.sidebar')?.addEventListener('wheel', (event) => {
 (function initSpotlight() {
   const sidebar = document.querySelector('.sidebar');
   if (!sidebar) return;
+  return; // cursor spotlight disabled for a cleaner look
 
   sidebar.addEventListener('mousemove', (e) => {
     const rect = sidebar.getBoundingClientRect();
