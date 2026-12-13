@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Harsh Jain | Portfolio</title>
   <link rel="icon" href="./Images/icon.png" />
-  <meta name="description" content="Portfolio of Harsh Jain — AI &amp; Software Engineer skilled in RAG, LLMs, DevOps, and full-stack development." />
+  <meta name="description" content="Portfolio of Harsh Jain, a software engineer who ships and owns production systems across backend, distributed systems, and applied AI." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -56,7 +56,7 @@
             <h2 class="subtitle-typewriter">
               <span id="typewriter-text"></span><span class="cursor">|</span>
             </h2>
-            <p class="hero-tagline">Building scalable AI and automation systems</p>
+            <p class="hero-tagline">Shipping production systems where backend meets applied AI</p>
             <div class="hero-meta">
               <span class="meta-item">
                 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -71,15 +71,15 @@
         <!-- Stats Grid -->
         <div class="stats-grid">
           <div class="stat-item">
-            <div class="stat-number" data-target="3.80" data-float="true">3.80</div>
+            <div class="stat-number" data-target="3.81" data-float="true">3.81</div>
             <div class="stat-label">GPA &middot; Dean's List</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number" data-target="2" data-suffix="+">2+</div>
+            <div class="stat-number" data-target="3" data-suffix="+">3+</div>
             <div class="stat-label">Years Experience</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number" data-target="5">5</div>
+            <div class="stat-number" data-target="7">7</div>
             <div class="stat-label">Roles Held</div>
           </div>
           <div class="stat-item">
@@ -153,7 +153,7 @@
           <div class="edu-card">
             <div class="edu-top">
               <span class="edu-school">University of Arizona</span>
-              <span class="edu-gpa">3.80 GPA</span>
+              <span class="edu-gpa">3.81 GPA</span>
             </div>
             <div class="edu-degree">BS Computer Science &middot; Minor in Software Engineering</div>
             <div class="edu-dates">Aug 2022 &ndash; May 2026</div>
@@ -164,6 +164,9 @@
             </div>
             <div class="edu-coursework">
               DSA &middot; OOP &middot; Neural Networks &middot; OS &middot; Networking &middot; Software Engineering
+            </div>
+            <div class="edu-coursework">
+              Technical Shadowing: Google SWE (Seattle) &middot; GoDaddy SWE (Tempe) &middot; Wells Fargo Quant Analytics
             </div>
           </div>
         </div>
@@ -194,13 +197,59 @@
         <div id="about" class="block intro-block">
           <div class="block-label">About</div>
           <p class="intro-text">
-            Computer Science graduate from the University of Arizona (3.80 GPA, Dean's List) with a focus on AI systems, backend engineering, and distributed systems. I build production-grade systems at the intersection of language models and real infrastructure — from RAG pipelines and LLM evaluation to distributed key-value stores, OS-level C work, and full-stack AI platforms.
+            Computer Science graduate from the University of Arizona (3.81 GPA, Dean's List) and currently a software engineer at Revenue Stream AI, where I own production features end to end for the company's first paying customers. I like going deep on a hard system until it is reliable, whether that is a status-tracking pipeline and billing engine in production, a Raft-based distributed key-value store, OS-level work in C, or full-stack apps with real data behind them.
           </p>
         </div>
 
         <!-- Experience Section Header -->
         <div id="experience" class="section-header">
           <span class="section-label-large">Experience</span>
+        </div>
+
+        <!-- Revenue Stream AI -->
+        <div class="block experience-block">
+          <div class="exp-meta">
+            <span class="exp-date">Sep 2026 &ndash; Present</span>
+          </div>
+          <div class="exp-content">
+            <p class="role">Software Engineer <span class="role-tag">Current</span></p>
+            <p class="company">Revenue Stream AI &nbsp;&middot;&nbsp; Remote</p>
+            <ul class="description">
+              <li>Own a status-tracking surface for the first production customer end to end, covering 1,400+ records and about 900 external checks a month, from the aggregation job and data contract to the API route and customer-facing panel.</li>
+              <li>Built usage metering and invoicing with per-record credits, month-close rules and generated notices, reconciling about $450K across 900 records between multiple source systems.</li>
+              <li>Replaced a manual download-and-retype workflow with a file parser and scheduled fetcher that reads structured records on an incremental sweep.</li>
+              <li>Closed 3 data-scoping defects where a session returned the wrong account's records, including one panel that read the wrong tenant entirely.</li>
+              <li>Redesigned the release process so merges land automatically once checks pass while every production deploy needs one independent approval, clearing a jammed PR queue without weakening controls.</li>
+            </ul>
+            <div class="badge-row">
+              <span class="badge">Production Systems</span>
+              <span class="badge">REST APIs</span>
+              <span class="badge">Billing &amp; Metering</span>
+              <span class="badge">Data Pipelines</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mercor -->
+        <div class="block experience-block">
+          <div class="exp-meta">
+            <span class="exp-date">Jul 2026 &ndash; Present</span>
+          </div>
+          <div class="exp-content">
+            <p class="role">AI Red Teaming Evaluator <span class="role-tag">Contract</span></p>
+            <p class="company">Mercor &middot; Cybersecurity &amp; Safety &nbsp;&middot;&nbsp; Remote</p>
+            <ul class="description">
+              <li>Author adversarial safety-evaluation data on the cybersecurity and cyberoffense track, designing calibrated Benign / Warn / Dangerous request triplets that test where LLMs should answer versus refuse.</li>
+              <li>Cover single-turn, agentic and multi-turn attack vectors, then tag model responses and attack patterns against a structured taxonomy with written rationales.</li>
+              <li>Treat over-refusal as a failure just like unsafe compliance, calibrating the boundary between genuine low-risk requests and real uplift toward harm.</li>
+            </ul>
+            <div class="badge-row">
+              <span class="badge">LLM Evaluation</span>
+              <span class="badge">Red Teaming</span>
+              <span class="badge">AI Safety</span>
+              <span class="badge">Adversarial Testing</span>
+            </div>
+          </div>
         </div>
 
         <!-- UA x McGraw Hill -->
@@ -235,10 +284,9 @@
             <p class="role">Computer Science Fellow</p>
             <p class="company">Handshake AI MOVE Program &nbsp;&middot;&nbsp; Remote</p>
             <ul class="description">
-              <li>Built reproducible Docker CI environments for automated testing of AI agent patches across diverse codebases at scale.</li>
-              <li>Re-implemented bug fixes across unfamiliar codebases as ground-truth; authored fail-to-pass test suites enabling automated patch validation.</li>
-              <li>Designed structured test harness patterns to improve coverage and reproducibility across agent-generated software patches.</li>
-              <li>Collaborated with engineering leads to refine prompt patterns and structured output formats, improving signal quality across benchmark iterations.</li>
+              <li>Built 22 Dockerized CI environments across 14+ open-source codebases and 6+ languages (Java, Go, TypeScript, Kotlin, C++, Python), with 15 accepted for production use, so a test suite ran identically on any machine.</li>
+              <li>Re-implemented bug fixes across unfamiliar codebases as ground truth and authored fail-to-pass test suites that let AI-generated patches be validated automatically.</li>
+              <li>Refined prompt patterns and structured output formats with engineering leads, improving signal quality across benchmark iterations.</li>
             </ul>
             <div class="badge-row">
               <span class="badge">AI Agent Benchmarking</span>
@@ -258,9 +306,9 @@
             <p class="role">Founding Engineer</p>
             <p class="company">SkillfullyAware (SAAQ) App &nbsp;&middot;&nbsp; Tucson</p>
             <ul class="description">
-              <li>Designed and built scalable REST API services processing structured and unstructured user input into analytics and reporting pipelines.</li>
-              <li>Led MVP backend from scratch: data models, service architecture, LLM API integrations, and vector retrieval shipped under fast-moving requirements.</li>
-              <li>Delivered features end-to-end across API, data layer, and system integrations; defined architecture patterns for extensible development.</li>
+              <li>Took the product from an empty repo to 200+ users in 6 weeks as the only backend engineer, designing the REST APIs, data models, retrieval layer and third-party integrations, and owning deployment.</li>
+              <li>Integrated external LLM APIs and vector retrieval to power early AI features under fast-moving requirements.</li>
+              <li>Fixed production issues across the API, database and integration layers by reproducing each from user reports, then confirming the fix with the person who raised it.</li>
             </ul>
             <div class="badge-row">
               <span class="badge">REST APIs</span>
@@ -296,16 +344,15 @@
         <!-- GRC Analyst -->
         <div class="block experience-block">
           <div class="exp-meta">
-            <span class="exp-date">Sep 2023 &ndash; Aug 2025</span>
+            <span class="exp-date">Aug 2023 &ndash; May 2026</span>
           </div>
           <div class="exp-content">
-            <p class="role">GRC Business Analyst</p>
+            <p class="role">Business Analyst (GRC)</p>
             <p class="company">University of Arizona ITS &nbsp;&middot;&nbsp; Tucson</p>
             <ul class="description">
+              <li>Standardized tracking for 77 university units across 17 policies by automating ServiceNow workflows, dashboards and status reporting across the university.</li>
               <li>Automated compliance workflows with scripting and data pipelines, reducing manual effort and risk across recurring audit processes.</li>
-              <li>Built reporting dashboards for audit-ready enterprise systems serving large cross-functional stakeholder groups at scale.</li>
               <li>Partnered with compliance officers &amp; system owners using ServiceNow GRC to assess controls and drive timely remediation.</li>
-              <li>Standardized data tracking and reporting across teams, improving compliance visibility and reducing audit cycle overhead.</li>
             </ul>
             <div class="badge-row">
               <span class="badge">ServiceNow GRC</span>
@@ -334,7 +381,7 @@
               </a>
             </p>
             <p class="description-text">
-              Full-stack web platform with a TypeScript/Next.js frontend, REST API backend, Prisma ORM with Neon Postgres, and a modular test execution engine — ships risk-tiered verdicts and structured reports exportable as JSON/CSV, deployed on Vercel.
+              Full-stack web platform with a TypeScript/Next.js frontend, REST API backend, Prisma ORM with Neon Postgres, and a modular test execution engine that ships risk-tiered verdicts and structured reports exportable as JSON/CSV, deployed on Vercel.
             </p>
             <div class="badge-row">
               <span class="badge orange">TypeScript</span>
@@ -378,7 +425,7 @@
               </a>
             </p>
             <p class="description-text">
-              Distributed key-value store with Raft consensus for leader election and log replication — achieves linearizable reads and fault-tolerant writes validated under simulated node failures and network partitions.
+              Distributed key-value store with Raft consensus for leader election and log replication, achieving linearizable reads and fault-tolerant writes validated under simulated node failures and network partitions.
             </p>
             <div class="badge-row">
               <span class="badge orange">Go</span>
@@ -400,7 +447,7 @@
               </a>
             </p>
             <p class="description-text">
-              Cooperative coroutine (fiber) library in C — hand-written x86-64 context switch, FIFO scheduler, and <code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_yield</code> / <code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_await</code> primitives. Zero dependencies.
+              Cooperative coroutine (fiber) library in C with a hand-written x86-64 context switch, FIFO scheduler, and<code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_yield</code> / <code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_await</code> primitives. Zero dependencies.
             </p>
             <div class="badge-row">
               <span class="badge orange">C</span>
@@ -421,7 +468,7 @@
               </a>
             </p>
             <p class="description-text">
-              POSIX-compliant Unix shell written in C — supports pipes, I/O redirection, job control, signal handling, and built-in commands.
+              POSIX-compliant Unix shell written in C, supporting pipes, I/O redirection, job control, signal handling, and built-in commands.
             </p>
             <div class="badge-row">
               <span class="badge orange">C</span>
@@ -432,13 +479,35 @@
           </div>
         </div>
 
+        <div class="block project-block">
+          <div class="project-year">2025</div>
+          <div class="project-content">
+            <p class="role">
+              <a href="https://github.com/Harsh7115/Personal-Finance-Website" target="_blank" class="project-link">
+                BudgetMasters
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </p>
+            <p class="description-text">
+              Full-stack personal finance app with interactive Chart.js visualizations (pie, bar and line) for spending and budgets, backed by a Node.js/Express API with MongoDB, category and date-range filtering, and a cross-user savings leaderboard.
+            </p>
+            <div class="badge-row">
+              <span class="badge orange">Node.js</span>
+              <span class="badge orange">Express</span>
+              <span class="badge orange">MongoDB</span>
+              <span class="badge orange">Chart.js</span>
+              <span class="badge orange">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
         <!-- Currently Focused On -->
         <div class="block focused-block">
           <div class="block-label">Currently Focused On</div>
           <ul class="focused-list">
-            <li>LLM evaluation, adversarial testing, and AI reliability — building systems that measure and improve how AI behaves in production</li>
-            <li>Agent benchmarking and AI safety research — connecting deployed AI behavior to evaluation methodology</li>
-            <li>Open to full-time AI engineering roles (F-1 OPT, authorized to work)</li>
+            <li>Shipping and owning production systems end to end: data pipelines, billing and metering, and the APIs and UIs built on top of them</li>
+            <li>LLM safety evaluation and adversarial red teaming, calibrating where models should help versus refuse</li>
+            <li>Open to full-time software and AI engineering roles in the US (F-1 STEM OPT, authorized to work)</li>
           </ul>
         </div>
 
