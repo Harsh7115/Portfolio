@@ -158,7 +158,6 @@ code {
 .hero-right { display: flex; justify-content: center; }
 .photo-card {
   position: relative;
-  transform: rotate(1.5deg);
   max-width: 370px;
   width: 100%;
 }
