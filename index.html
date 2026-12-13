@@ -3,543 +3,335 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harsh Jain | Portfolio</title>
-  <link rel="icon" href="./Images/icon.png" />
-  <meta name="description" content="Portfolio of Harsh Jain, a software engineer who ships and owns production systems across backend, distributed systems, and applied AI." />
-  <link rel="stylesheet" href="styles.css" />
+  <title>Harsh Jain</title>
+  <meta name="description" content="Harsh Jain — software engineer who ships production systems where backend meets applied AI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
+  <!-- Top bar -->
+  <header class="topbar" id="topbar">
+    <a href="#top" class="brand">Harsh Jain</a>
+    <nav class="nav">
+      <a href="#work" class="nav-link" data-target="work">Work</a>
+      <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+      <a href="#toolbox" class="nav-link" data-target="toolbox">Toolbox</a>
+      <a href="#contact" class="nav-link" data-target="contact">Contact</a>
+    </nav>
+  </header>
 
-  <!-- Scroll progress bar -->
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <main class="wrap" id="top">
 
-  <!-- Top Navigation -->
-  <nav class="top-nav" id="topNav">
-    <div class="nav-pill">
-      <a href="#about" class="nav-link" data-section="about">About</a>
-      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
-      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
-      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
-    </div>
-  </nav>
-
-  <!-- Animated background -->
-  <div class="bg-gradient" aria-hidden="true">
-    <div class="gradient-orb orb-1"></div>
-    <div class="gradient-orb orb-2"></div>
-    <div class="gradient-orb orb-3"></div>
-  </div>
-
-  <div class="container">
-    <!-- Sidebar -->
-    <div class="sidebar">
-      <div class="sidebar-inner">
-        <!-- Hero Section -->
-        <div class="hero-section">
-          <div class="hero-status">
-            <span class="status-dot"></span>
-            <span class="status-text">Available for opportunities</span>
-          </div>
-          <div class="profile-pic">
-            <div class="glow-ring-outer"></div>
-            <div class="glow-ring"></div>
-            <img src="./Images/harsh-grad.jpg" alt="Harsh Jain" />
-          </div>
-          <div class="hero-text">
-            <h1 class="gradient-name">Harsh Jain</h1>
-            <h2 class="subtitle-typewriter">
-              <span id="typewriter-text">Software Engineer</span>
-            </h2>
-            <p class="hero-tagline">Shipping production systems where backend meets applied AI</p>
-            <div class="hero-meta">
-              <span class="meta-item">
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Tucson, AZ
-              </span>
-              <span class="meta-dot">&middot;</span>
-              <span class="meta-item">May 2026 Graduate</span>
-            </div>
-          </div>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-left">
+        <p class="eyebrow">B.S. Computer Science, University of Arizona '26 &middot; 3.81 GPA, Dean's List &middot; Tucson, AZ</p>
+        <h1 class="hero-title">Hi, I'm Harsh. I'm a <span class="accent">software engineer</span> who ships production systems where backend meets applied AI.</h1>
+        <div class="hero-bio">
+          <p>At <strong>Revenue Stream AI</strong> I own production features end to end for the company's first paying customers, a status-tracking pipeline and billing engine covering <strong>1,400+ records</strong> and about <strong>900 checks</strong> a month, reconciling <strong>$450K+</strong> across source systems. I like going deep on a hard system until it is reliable, whether that is a billing engine in production, a Raft-based distributed key-value store, OS-level work in C, or full-stack apps with real data behind them.</p>
+          <p>I graduated in May 2026 and I'm looking for full-time software and AI engineering roles.</p>
         </div>
-
-        <!-- Stats Grid -->
-        <div class="stats-grid">
-          <div class="stat-item">
-            <div class="stat-number" data-target="3.81" data-float="true">3.81</div>
-            <div class="stat-label">GPA &middot; Dean's List</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="3" data-suffix="+">3+</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-target="7">7</div>
-            <div class="stat-label">Roles Held</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number">AI</div>
-            <div class="stat-label">Focused Engineer</div>
-          </div>
-        </div>
-
-        <!-- Categorized Tech Stack -->
-        <div class="tech-section">
-          <p class="section-label">Technologies</p>
-          <div class="tech-grid">
-            <div class="tech-row">
-              <span class="cat-name">Languages</span>
-              <div class="cat-pills">
-                <span class="tpill">Python</span>
-                <span class="tpill">Go</span>
-                <span class="tpill">Java</span>
-                <span class="tpill">TypeScript</span>
-                <span class="tpill">SQL</span>
-                <span class="tpill">C &middot; C++</span>
-              </div>
-            </div>
-            <div class="tech-row">
-              <span class="cat-name">AI &amp; LLM</span>
-              <div class="cat-pills">
-                <span class="tpill hi">RAG Pipelines</span>
-                <span class="tpill hi">LLM APIs</span>
-                <span class="tpill hi">LangChain</span>
-                <span class="tpill hi">Vector DBs</span>
-                <span class="tpill hi">OpenAI API</span>
-                <span class="tpill hi">Prompt Eng.</span>
-              </div>
-            </div>
-            <div class="tech-row">
-              <span class="cat-name">Backend</span>
-              <div class="cat-pills">
-                <span class="tpill">REST APIs</span>
-                <span class="tpill">FastAPI</span>
-                <span class="tpill">Node.js</span>
-                <span class="tpill">Redis</span>
-                <span class="tpill">PostgreSQL</span>
-                <span class="tpill">gRPC</span>
-              </div>
-            </div>
-            <div class="tech-row">
-              <span class="cat-name">Cloud</span>
-              <div class="cat-pills">
-                <span class="tpill">AWS (Lambda, S3)</span>
-                <span class="tpill">Docker</span>
-                <span class="tpill">GitHub Actions</span>
-                <span class="tpill">CI/CD</span>
-              </div>
-            </div>
-            <div class="tech-row">
-              <span class="cat-name">Engineering</span>
-              <div class="cat-pills">
-                <span class="tpill">System Design</span>
-                <span class="tpill">Distributed Systems</span>
-                <span class="tpill">Fault Tolerance</span>
-                <span class="tpill">Testing &amp; QA</span>
-                <span class="tpill">Agile</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Education -->
-        <div class="edu-section">
-          <p class="section-label">Education</p>
-          <div class="edu-card">
-            <div class="edu-top">
-              <span class="edu-school">University of Arizona</span>
-              <span class="edu-gpa">3.81 GPA</span>
-            </div>
-            <div class="edu-degree">BS Computer Science &middot; Minor in Software Engineering</div>
-            <div class="edu-dates">Aug 2022 &ndash; May 2026</div>
-            <div class="edu-honors">
-              <span class="honor-tag">Highest Merit Scholarship</span>
-              <span class="honor-tag">Dean's List</span>
-              <span class="honor-tag">Highest Academic Distinction</span>
-            </div>
-            <div class="edu-coursework">
-              DSA &middot; OOP &middot; Neural Networks &middot; OS &middot; Networking &middot; Software Engineering
-            </div>
-            <div class="edu-coursework">
-              Technical Shadowing: Google SWE (Seattle) &middot; GoDaddy SWE (Tempe) &middot; Wells Fargo Quant Analytics
-            </div>
-          </div>
-        </div>
-
-        <!-- Social Links -->
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/-harshitjain/" target="_blank" class="social-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
-          </a>
-          <a href="mailto:harshjain.cs.30@gmail.com" class="social-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
-            Email
-          </a>
-          <a href="https://github.com/harsh7115" target="_blank" class="social-btn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            GitHub
-          </a>
+        <div class="hero-actions">
+          <a href="mailto:harshjain.cs.30@gmail.com" class="btn">Email me</a>
+          <a href="https://github.com/Harsh7115" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+          <a href="https://www.linkedin.com/in/-harshitjain/" target="_blank" rel="noopener" class="link-arrow">LinkedIn <span>&#8599;</span></a>
         </div>
       </div>
-    </div>
+      <div class="hero-right">
+        <figure class="photo-card">
+          <span class="invader" aria-hidden="true">&#128126;</span>
+          <img src="./Images/harsh-grad.jpg" alt="Harsh Jain" />
+          <figcaption>University of Arizona</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <!-- Main Content -->
-    <div class="content" id="mainContent">
-      <div class="content-text">
+    <!-- ===== WORK ===== -->
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2 class="section-title"><span class="hash">#</span> Work</h2>
+        <p class="section-tag">Shipping production systems for real customers.</p>
+      </div>
 
-        <!-- About -->
-        <div id="about" class="block intro-block">
-          <div class="block-label">About</div>
-          <p class="intro-text">
-            Computer Science graduate from the University of Arizona (3.81 GPA, Dean's List) and currently a software engineer at Revenue Stream AI, where I own production features end to end for the company's first paying customers. I like going deep on a hard system until it is reliable, whether that is a status-tracking pipeline and billing engine in production, a Raft-based distributed key-value store, OS-level work in C, or full-stack apps with real data behind them.
-          </p>
-        </div>
-
-        <!-- Experience Section Header -->
-        <div id="experience" class="section-header">
-          <span class="section-label-large">Experience</span>
-        </div>
-
-        <!-- Revenue Stream AI -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Sep 2026 &ndash; Present</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">Software Engineer <span class="role-tag">Current</span></p>
-            <p class="company">Revenue Stream AI &nbsp;&middot;&nbsp; Remote</p>
-            <ul class="description">
-              <li>Own a status-tracking surface for the first production customer end to end, covering 1,400+ records and about 900 external checks a month, from the aggregation job and data contract to the API route and customer-facing panel.</li>
-              <li>Built usage metering and invoicing with per-record credits, month-close rules and generated notices, reconciling about $450K across 900 records between multiple source systems.</li>
-              <li>Replaced a manual download-and-retype workflow with a file parser and scheduled fetcher that reads structured records on an incremental sweep.</li>
-              <li>Closed 3 data-scoping defects where a session returned the wrong account's records, including one panel that read the wrong tenant entirely.</li>
-              <li>Redesigned the release process so merges land automatically once checks pass while every production deploy needs one independent approval, clearing a jammed PR queue without weakening controls.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">Production Systems</span>
-              <span class="badge">REST APIs</span>
-              <span class="badge">Billing &amp; Metering</span>
-              <span class="badge">Data Pipelines</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Mercor -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Jul 2026 &ndash; Present</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">AI Red Teaming Evaluator <span class="role-tag">Contract</span></p>
-            <p class="company">Mercor &middot; Cybersecurity &amp; Safety &nbsp;&middot;&nbsp; Remote</p>
-            <ul class="description">
-              <li>Author adversarial safety-evaluation data on the cybersecurity and cyberoffense track, designing calibrated Benign / Warn / Dangerous request triplets that test where LLMs should answer versus refuse.</li>
-              <li>Cover single-turn, agentic and multi-turn attack vectors, then tag model responses and attack patterns against a structured taxonomy with written rationales.</li>
-              <li>Treat over-refusal as a failure just like unsafe compliance, calibrating the boundary between genuine low-risk requests and real uplift toward harm.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">LLM Evaluation</span>
-              <span class="badge">Red Teaming</span>
-              <span class="badge">AI Safety</span>
-              <span class="badge">Adversarial Testing</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- UA x McGraw Hill -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Jan 2026 &ndash; May 2026</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">AI Systems Engineer <span class="role-tag">POC</span></p>
-            <p class="company">University of Arizona &times; McGraw Hill &nbsp;&middot;&nbsp; Remote</p>
-            <ul class="description">
-              <li>Built production backend for a RAG-based AI assistant: document ingestion, retrieval pipeline, prompt routing, and GPT API integration.</li>
-              <li>Designed role-based access controls and retrieval scoping enabling instructors to configure assistants constrained to course materials.</li>
-              <li>Iterated on chunking and retrieval strategies to improve multi-step query accuracy and output consistency across configurations.</li>
-              <li>Developed test harnesses to validate retrieval quality and output behavior across model and configuration changes.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">RAG</span>
-              <span class="badge">LLM Systems</span>
-              <span class="badge">Prompt Engineering</span>
-              <span class="badge">GPT API</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Handshake Fellowship -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Sep 2025 &ndash; Apr 2026</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">Computer Science Fellow</p>
-            <p class="company">Handshake AI MOVE Program &nbsp;&middot;&nbsp; Remote</p>
-            <ul class="description">
-              <li>Built 22 Dockerized CI environments across 14+ open-source codebases and 6+ languages (Java, Go, TypeScript, Kotlin, C++, Python), with 15 accepted for production use, so a test suite ran identically on any machine.</li>
-              <li>Re-implemented bug fixes across unfamiliar codebases as ground truth and authored fail-to-pass test suites that let AI-generated patches be validated automatically.</li>
-              <li>Refined prompt patterns and structured output formats with engineering leads, improving signal quality across benchmark iterations.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">AI Agent Benchmarking</span>
-              <span class="badge">Docker</span>
-              <span class="badge">LLM Evaluation</span>
-              <span class="badge">Fail-to-Pass Testing</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- SAAQ -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Oct 2025 &ndash; Jan 2026</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">Founding Engineer</p>
-            <p class="company">SkillfullyAware (SAAQ) App &nbsp;&middot;&nbsp; Tucson</p>
-            <ul class="description">
-              <li>Took the product from an empty repo to 200+ users in 6 weeks as the only backend engineer, designing the REST APIs, data models, retrieval layer and third-party integrations, and owning deployment.</li>
-              <li>Integrated external LLM APIs and vector retrieval to power early AI features under fast-moving requirements.</li>
-              <li>Fixed production issues across the API, database and integration layers by reproducing each from user reports, then confirming the fix with the person who raised it.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">REST APIs</span>
-              <span class="badge">Vector Databases</span>
-              <span class="badge">LangChain</span>
-              <span class="badge">MVP Development</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Andrew Weil Center -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Aug 2025 &ndash; Nov 2025</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">AI Solutions Developer</p>
-            <p class="company">Andrew Weil Center for Integrative Medicine &nbsp;&middot;&nbsp; Tucson</p>
-            <ul class="description">
-              <li>Built modular backend services and document ingestion pipelines for AI-driven healthcare applications emphasizing fault tolerance.</li>
-              <li>Integrated AWS components (Lambda, S3) to support backend workflows; standardized API contracts and schemas across ingestion pipelines.</li>
-              <li>Collaborated with clinical and technical teams to define reliability requirements for services handling structured medical content.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">AWS Lambda &amp; S3</span>
-              <span class="badge">RAG</span>
-              <span class="badge">Fault Tolerance</span>
-              <span class="badge">Healthcare AI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- GRC Analyst -->
-        <div class="block experience-block">
-          <div class="exp-meta">
-            <span class="exp-date">Aug 2023 &ndash; May 2026</span>
-          </div>
-          <div class="exp-content">
-            <p class="role">Business Analyst (GRC)</p>
-            <p class="company">University of Arizona ITS &nbsp;&middot;&nbsp; Tucson</p>
-            <ul class="description">
-              <li>Standardized tracking for 77 university units across 17 policies by automating ServiceNow workflows, dashboards and status reporting across the university.</li>
-              <li>Automated compliance workflows with scripting and data pipelines, reducing manual effort and risk across recurring audit processes.</li>
-              <li>Partnered with compliance officers &amp; system owners using ServiceNow GRC to assess controls and drive timely remediation.</li>
-            </ul>
-            <div class="badge-row">
-              <span class="badge">ServiceNow GRC</span>
-              <span class="badge">SQL</span>
-              <span class="badge">Data Pipelines</span>
-              <span class="badge">Compliance</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Projects Section Header -->
-        <div id="projects" class="section-header">
-          <span class="section-label-large">Projects</span>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2026</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://guardrail-auditor.vercel.app/" target="_blank" class="project-link">
-                Guardrail Auditor
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="https://github.com/Harsh7115/guardrail-auditor" target="_blank" class="project-link" style="margin-left:10px;font-size:0.78em;opacity:0.6;">GitHub
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:3px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              Full-stack web platform with a TypeScript/Next.js frontend, REST API backend, Prisma ORM with Neon Postgres, and a modular test execution engine that ships risk-tiered verdicts and structured reports exportable as JSON/CSV, deployed on Vercel.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">TypeScript</span>
-              <span class="badge orange">Next.js 14</span>
-              <span class="badge orange">Prisma</span>
-              <span class="badge orange">Neon Postgres</span>
-              <span class="badge orange">AI Safety</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2025</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://github.com/Harsh7115" target="_blank" class="project-link">
-                pgai-voicebot
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              Outbound voice AI adversarial testing system that places real calls to clinic AI agents, simulates 12 patient scenarios (appointment booking, medication refills, insurance navigation), and generates stereo MP3 recordings with timestamped transcripts for root-cause replay and failure analysis.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">Python</span>
-              <span class="badge orange">Twilio Voice API</span>
-              <span class="badge orange">OpenAI Realtime API</span>
-              <span class="badge orange">ffmpeg</span>
-              <span class="badge orange">Adversarial Testing</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2026</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://github.com/Harsh7115/go-distributed-kv" target="_blank" class="project-link">
-                go-distributed-kv
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              Distributed key-value store with Raft consensus for leader election and log replication, achieving linearizable reads and fault-tolerant writes validated under simulated node failures and network partitions.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">Go</span>
-              <span class="badge orange">Raft Consensus</span>
-              <span class="badge orange">gRPC</span>
-              <span class="badge orange">Distributed Systems</span>
-              <span class="badge orange">Docker</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2026</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://github.com/Harsh7115/c-coroutine" target="_blank" class="project-link">
-                c-coroutine
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              Cooperative coroutine (fiber) library in C with a hand-written x86-64 context switch, FIFO scheduler, and<code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_yield</code> / <code style="font-family:'JetBrains Mono',monospace;font-size:0.78em;color:var(--accent);opacity:0.85">co_await</code> primitives. Zero dependencies.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">C</span>
-              <span class="badge orange">x86-64 Assembly</span>
-              <span class="badge orange">OS Internals</span>
-              <span class="badge orange">Context Switching</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2026</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://github.com/Harsh7115/unix-shell" target="_blank" class="project-link">
-                unix-shell
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              POSIX-compliant Unix shell written in C, supporting pipes, I/O redirection, job control, signal handling, and built-in commands.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">C</span>
-              <span class="badge orange">POSIX</span>
-              <span class="badge orange">Systems Programming</span>
-              <span class="badge orange">Signal Handling</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="block project-block">
-          <div class="project-year">2025</div>
-          <div class="project-content">
-            <p class="role">
-              <a href="https://github.com/Harsh7115/Personal-Finance-Website" target="_blank" class="project-link">
-                BudgetMasters
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline;margin-left:4px;vertical-align:middle"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </p>
-            <p class="description-text">
-              Full-stack personal finance app with interactive Chart.js visualizations (pie, bar and line) for spending and budgets, backed by a Node.js/Express API with MongoDB, category and date-range filtering, and a cross-user savings leaderboard.
-            </p>
-            <div class="badge-row">
-              <span class="badge orange">Node.js</span>
-              <span class="badge orange">Express</span>
-              <span class="badge orange">MongoDB</span>
-              <span class="badge orange">Chart.js</span>
-              <span class="badge orange">REST APIs</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Currently Focused On -->
-        <div class="block focused-block">
-          <div class="block-label">Currently Focused On</div>
-          <ul class="focused-list">
-            <li>Shipping and owning production systems end to end: data pipelines, billing and metering, and the APIs and UIs built on top of them</li>
-            <li>LLM safety evaluation and adversarial red teaming, calibrating where models should help versus refuse</li>
-            <li>Open to full-time software and AI engineering roles in the US (F-1 STEM OPT, authorized to work)</li>
+      <div class="entry">
+        <div class="entry-date">Sep 2026 &ndash; Present</div>
+        <div class="entry-body">
+          <h3 class="entry-role">Software Engineer <span class="pill">Current</span></h3>
+          <p class="entry-org">Revenue Stream AI &middot; Remote</p>
+          <ul class="dash">
+            <li>Own a status-tracking surface for the first production customer end to end, covering 1,400+ records and about 900 external checks a month, from the aggregation job and data contract to the API route and customer-facing panel.</li>
+            <li>Built usage metering and invoicing with per-record credits, month-close rules and generated notices, reconciling about $450K across 900 records between multiple source systems.</li>
+            <li>Replaced a manual download-and-retype workflow with a file parser and scheduled fetcher that reads structured records on an incremental sweep.</li>
+            <li>Closed 3 data-scoping defects where a session returned the wrong account's records, including one panel that read the wrong tenant entirely.</li>
+            <li>Redesigned the release process so merges land automatically once checks pass while every production deploy needs one independent approval, clearing a jammed PR queue without weakening controls.</li>
           </ul>
         </div>
-
-        <!-- Beyond Tech -->
-        <div id="contact" class="block beyond-block">
-          <div class="block-label">Beyond Tech</div>
-          <p class="intro-text">
-            When I'm not building or coding, I like pushing myself in other ways, whether through training, sports, or learning about geopolitics and human behavior. I'm naturally curious about how complex systems work, and that perspective shows up in the way I think about software and real-world problems.
-          </p>
-        </div>
-
-        <!-- Resume -->
-        <div class="resume-container">
-          <a href="./Resume.pdf" download class="resume-btn">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download R&eacute;sum&eacute;
-          </a>
-        </div>
-
-        <!-- Footer -->
-        <footer class="footer">
-          <p class="footer-copy">&copy; 2026 Harsh Jain</p>
-          <div class="footer-links">
-            <a href="mailto:harshjain.cs.30@gmail.com" class="footer-link">Contact</a>
-            <a href="https://linkedin.com/in/-harshitjain/" target="_blank" class="footer-link">LinkedIn</a>
-            <a href="https://github.com/harsh7115" target="_blank" class="footer-link">GitHub</a>
-          </div>
-        </footer>
-
+        <div class="entry-stack">Python, REST APIs, Billing &amp; Metering, Data Pipelines</div>
       </div>
-    </div>
-  </div>
+
+      <div class="entry">
+        <div class="entry-date">Jul 2026 &ndash; Present</div>
+        <div class="entry-body">
+          <h3 class="entry-role">AI Red Teaming Evaluator <span class="pill">Contract</span></h3>
+          <p class="entry-org">Mercor &middot; Cybersecurity &amp; Safety &middot; Remote</p>
+          <ul class="dash">
+            <li>Author adversarial safety-evaluation data on the cybersecurity and cyberoffense track, designing calibrated Benign / Warn / Dangerous request triplets that test where LLMs should answer versus refuse.</li>
+            <li>Cover single-turn, agentic and multi-turn attack vectors, then tag model responses and attack patterns against a structured taxonomy with written rationales.</li>
+            <li>Treat over-refusal as a failure just like unsafe compliance, calibrating the boundary between genuine low-risk requests and real uplift toward harm.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">LLM Evaluation, Red Teaming, AI Safety, Adversarial Testing</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Jan 2026 &ndash; May 2026</div>
+        <div class="entry-body">
+          <h3 class="entry-role">AI Systems Engineer <span class="pill">POC</span></h3>
+          <p class="entry-org">University of Arizona &times; McGraw Hill &middot; Remote</p>
+          <ul class="dash">
+            <li>Built production backend for a RAG-based AI assistant: document ingestion, retrieval pipeline, prompt routing, and GPT API integration.</li>
+            <li>Designed role-based access controls and retrieval scoping enabling instructors to configure assistants constrained to course materials.</li>
+            <li>Iterated on chunking and retrieval strategies to improve multi-step query accuracy and output consistency across configurations.</li>
+            <li>Developed test harnesses to validate retrieval quality and output behavior across model and configuration changes.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">RAG, LLM Systems, Prompt Engineering, GPT API</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Sep 2025 &ndash; Apr 2026</div>
+        <div class="entry-body">
+          <h3 class="entry-role">Computer Science Fellow</h3>
+          <p class="entry-org">Handshake AI MOVE Program &middot; Remote</p>
+          <ul class="dash">
+            <li>Built 22 Dockerized CI environments across 14+ open-source codebases and 6+ languages (Java, Go, TypeScript, Kotlin, C++, Python), with 15 accepted for production use, so a test suite ran identically on any machine.</li>
+            <li>Re-implemented bug fixes across unfamiliar codebases as ground truth and authored fail-to-pass test suites that let AI-generated patches be validated automatically.</li>
+            <li>Refined prompt patterns and structured output formats with engineering leads, improving signal quality across benchmark iterations.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">AI Agent Benchmarking, Docker, LLM Evaluation, Fail-to-Pass Testing</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Oct 2025 &ndash; Jan 2026</div>
+        <div class="entry-body">
+          <h3 class="entry-role">Founding Engineer</h3>
+          <p class="entry-org">SkillfullyAware (SAAQ) &middot; Tucson</p>
+          <ul class="dash">
+            <li>Took the product from an empty repo to 200+ users in 6 weeks as the only backend engineer, designing the REST APIs, data models, retrieval layer and third-party integrations, and owning deployment.</li>
+            <li>Integrated external LLM APIs and vector retrieval to power early AI features under fast-moving requirements.</li>
+            <li>Fixed production issues across the API, database and integration layers by reproducing each from user reports, then confirming the fix with the person who raised it.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">REST APIs, Vector Databases, LangChain, MVP Development</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Aug 2025 &ndash; Nov 2025</div>
+        <div class="entry-body">
+          <h3 class="entry-role">AI Solutions Developer</h3>
+          <p class="entry-org">Andrew Weil Center for Integrative Medicine &middot; Tucson</p>
+          <ul class="dash">
+            <li>Built modular backend services and document ingestion pipelines for AI-driven healthcare applications emphasizing fault tolerance.</li>
+            <li>Integrated AWS components (Lambda, S3) to support backend workflows; standardized API contracts and schemas across ingestion pipelines.</li>
+            <li>Collaborated with clinical and technical teams to define reliability requirements for services handling structured medical content.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">AWS Lambda &amp; S3, RAG, Fault Tolerance, Healthcare AI</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Aug 2023 &ndash; May 2026</div>
+        <div class="entry-body">
+          <h3 class="entry-role">Business Analyst (GRC)</h3>
+          <p class="entry-org">University of Arizona ITS &middot; Tucson</p>
+          <ul class="dash">
+            <li>Standardized tracking for 77 university units across 17 policies by automating ServiceNow workflows, dashboards and status reporting across the university.</li>
+            <li>Automated compliance workflows with scripting and data pipelines, reducing manual effort and risk across recurring audit processes.</li>
+            <li>Partnered with compliance officers and system owners using ServiceNow GRC to assess controls and drive timely remediation.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">ServiceNow GRC, SQL, Data Pipelines, Compliance</div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2 class="section-title"><span class="hash">#</span> Projects</h2>
+        <p class="section-tag">Things I've built for work, class, and myself.</p>
+      </div>
+
+      <div class="project">
+        <div class="project-num">01</div>
+        <div class="project-body">
+          <h3 class="project-name">Guardrail Auditor</h3>
+          <p class="project-desc">Full-stack web platform with a TypeScript/Next.js frontend, REST API backend, Prisma ORM with Neon Postgres, and a modular test execution engine that ships risk-tiered verdicts and structured reports exportable as JSON/CSV, deployed on Vercel.</p>
+          <p class="project-stack">TypeScript &middot; Next.js 14 &middot; Prisma &middot; Neon Postgres &middot; AI Safety</p>
+        </div>
+        <div class="project-links">
+          <a href="https://guardrail-auditor.vercel.app/" target="_blank" rel="noopener" class="link-arrow">Live <span>&#8599;</span></a>
+          <a href="https://github.com/Harsh7115/guardrail-auditor" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-num">02</div>
+        <div class="project-body">
+          <h3 class="project-name">pgai-voicebot</h3>
+          <p class="project-desc">Outbound voice AI adversarial testing system that places real calls to clinic AI agents, simulates 12 patient scenarios (appointment booking, medication refills, insurance navigation), and generates stereo MP3 recordings with timestamped transcripts for root-cause replay and failure analysis.</p>
+          <p class="project-stack">Python &middot; Twilio Voice API &middot; OpenAI Realtime API &middot; ffmpeg &middot; Adversarial Testing</p>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Harsh7115" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-num">03</div>
+        <div class="project-body">
+          <h3 class="project-name">go-distributed-kv</h3>
+          <p class="project-desc">Distributed key-value store with Raft consensus for leader election and log replication, achieving linearizable reads and fault-tolerant writes validated under simulated node failures and network partitions.</p>
+          <p class="project-stack">Go &middot; Raft Consensus &middot; gRPC &middot; Distributed Systems &middot; Docker</p>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Harsh7115/go-distributed-kv" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-num">04</div>
+        <div class="project-body">
+          <h3 class="project-name">c-coroutine</h3>
+          <p class="project-desc">Cooperative coroutine (fiber) library in C with a hand-written x86-64 context switch, FIFO scheduler, and <code>co_yield</code> / <code>co_await</code> primitives. Zero dependencies.</p>
+          <p class="project-stack">C &middot; x86-64 Assembly &middot; OS Internals &middot; Context Switching</p>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Harsh7115/c-coroutine" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-num">05</div>
+        <div class="project-body">
+          <h3 class="project-name">unix-shell</h3>
+          <p class="project-desc">POSIX-compliant Unix shell written in C, supporting pipes, I/O redirection, job control, signal handling, and built-in commands.</p>
+          <p class="project-stack">C &middot; POSIX &middot; Systems Programming &middot; Signal Handling</p>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Harsh7115/unix-shell" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-num">06</div>
+        <div class="project-body">
+          <h3 class="project-name">BudgetMasters</h3>
+          <p class="project-desc">Full-stack personal finance app with interactive Chart.js visualizations (pie, bar and line) for spending and budgets, backed by a Node.js/Express API with MongoDB, category and date-range filtering, and a cross-user savings leaderboard.</p>
+          <p class="project-stack">Node.js &middot; Express &middot; MongoDB &middot; Chart.js &middot; REST APIs</p>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Harsh7115/Personal-Finance-Website" target="_blank" rel="noopener" class="link-arrow">GitHub <span>&#8599;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TOOLBOX ===== -->
+    <section class="section" id="toolbox">
+      <div class="section-head">
+        <h2 class="section-title"><span class="hash">#</span> Toolbox</h2>
+        <p class="section-tag">What I reach for most.</p>
+      </div>
+      <div class="toolbox-grid">
+        <div class="tool-cat">
+          <p class="tool-label">Languages</p>
+          <p class="tool-list">Python, Go, Java, TypeScript, JavaScript, SQL, C, C++</p>
+        </div>
+        <div class="tool-cat">
+          <p class="tool-label">AI &amp; LLM</p>
+          <p class="tool-list">RAG pipelines, LLM APIs, LangChain, vector databases, OpenAI API, prompt engineering, LLM evaluation</p>
+        </div>
+        <div class="tool-cat">
+          <p class="tool-label">Backend &amp; data</p>
+          <p class="tool-list">REST APIs, FastAPI, Node.js, Express, Redis, PostgreSQL, MongoDB, gRPC</p>
+        </div>
+        <div class="tool-cat">
+          <p class="tool-label">Cloud &amp; DevOps</p>
+          <p class="tool-list">AWS (Lambda, S3), Docker, GitHub Actions, CI/CD, Linux</p>
+        </div>
+        <div class="tool-cat">
+          <p class="tool-label">Engineering</p>
+          <p class="tool-list">System design, distributed systems, fault tolerance, testing &amp; QA, Agile</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education">
+      <div class="section-head">
+        <h2 class="section-title"><span class="hash">#</span> Education</h2>
+        <p class="section-tag">Where I trained, and who I learned from.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-date">Aug 2022 &ndash; May 2026</div>
+        <div class="entry-body">
+          <h3 class="entry-role">University of Arizona <span class="pill">3.81 GPA</span></h3>
+          <p class="entry-org">B.S. Computer Science &middot; Minor in Software Engineering &middot; Tucson, AZ</p>
+          <ul class="dash">
+            <li>Honors: Highest Merit Scholarship, Dean's List, Highest Academic Distinction.</li>
+            <li>Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, Neural Networks, Operating Systems, Computer Networking, Software Engineering.</li>
+            <li>Technical shadowing: Google SWE (Seattle), GoDaddy SWE (Tempe), Wells Fargo Quant Analytics.</li>
+          </ul>
+        </div>
+        <div class="entry-stack">Dean's List, Highest Academic Distinction</div>
+      </div>
+    </section>
+
+    <!-- ===== NOW ===== -->
+    <section class="section" id="now">
+      <div class="section-head">
+        <h2 class="section-title"><span class="hash">#</span> Now</h2>
+        <p class="section-tag">What I'm focused on.</p>
+      </div>
+      <div class="now-block">
+        <ul class="dash">
+          <li>Shipping and owning production systems end to end: data pipelines, billing and metering, and the APIs and UIs built on top of them.</li>
+          <li>LLM safety evaluation and adversarial red teaming, calibrating where models should help versus refuse.</li>
+          <li>Open to full-time software and AI engineering roles in the US (F-1 STEM OPT, authorized to work).</li>
+        </ul>
+        <p class="now-beyond">Beyond the work, I push myself through training, sports, and reading about geopolitics and human behavior. I'm curious about how complex systems work, and that perspective shows up in how I think about software.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <h2 class="contact-title">Say hello :)</h2>
+      <p class="contact-copy">I'm looking for full-time software and AI engineering roles in the US where I can own a system all the way to production, from the data layer to the customer-facing surface. I'm on F-1 STEM OPT and authorized to work. Email is the fastest way to reach me.</p>
+      <div class="contact-email">
+        <a href="mailto:harshjain.cs.30@gmail.com" class="email-link" id="emailLink">harshjain.cs.30@gmail.com</a>
+        <button class="copy-btn" id="copyBtn" type="button">Copy</button>
+      </div>
+      <p class="contact-socials">
+        <a href="https://github.com/Harsh7115" target="_blank" rel="noopener">GitHub</a>
+        <span class="dot">&middot;</span>
+        <a href="https://www.linkedin.com/in/-harshitjain/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="foot">
+      <p>&copy; 2026 Harsh Jain</p>
+      <a href="#top" class="to-top">Back to top &#8593;</a>
+    </footer>
+
+  </main>
+
+  <!-- Floating resume -->
+  <a href="./Resume.pdf" class="resume-fab" target="_blank" rel="noopener" title="Download resume (PDF)" aria-label="Download resume">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+  </a>
 
   <script src="index.js"></script>
 </body>
